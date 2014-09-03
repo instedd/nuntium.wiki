@@ -1,0 +1,5 @@
+= How messages are routed from applications to channels back and forth =
+
+Routing can refer to:
+  * [[AOMessageRouting|AO Message Routing]]: which [[Channels|outgoing channel]] should receive a message when more than one candidate channel is available.
+  * [[ATMessageRouting|AT Message Routing]]: which [[Applications|application]] should receive a message that was received via an [[Channels|incoming channel]].

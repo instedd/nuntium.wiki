@@ -1,0 +1,11 @@
+== How an Application Terminated message is routed to an Application ==
+
+{{http://docs.google.com/drawings/pub?id=1W42K2Bs_f-DVX79I2KjYJE86FtgqdvfINMyUdF6TdMs&w=950&h=214&f=.png}}
+
+These steps are ran when a message arrives to Nuntium through an inbound channel:
+
+  # Execute the [[Rules|AT rules]] specified for the incoming channel.
+  # If the message is SMS, save "country" and/or "carrier" if these attributes were specified by any of the previous rules.
+  # Run the attribute inference if "country" and/or "carrier" are still unknown.
+  # Run the [[Rules|application routing rules]], unless the rules in the first point has set the "application" attribute. **This step is not run if the account has only one application.**
+  # Save the incoming channel in the address source table for the target application.

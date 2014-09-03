@@ -1,0 +1,11 @@
+= Troubleshooting SMPP connections with tcpdump and WireShark =
+
+== Use tcpdump to capture some packets ==
+
+{{{
+# sudo tcpdump -i eth0 -nnvvS -s 65535 -w smpp.cap host telco_internal_ip
+}}}
+
+== Use WireShark to analyse the packets ==
+
+Install [[http://www.wireshark.org|WireShark]] on your development machine and open the captured file

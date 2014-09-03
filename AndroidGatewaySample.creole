@@ -1,0 +1,16 @@
+= Android Gateway Example App =
+
+See the following example to SMS-enable your web application anywhere in the world with no need to plug things into servers. All you need is an Android phone that can connect to the internet (via WIFI, Edge or 3G) and download the Nuntium Local Gateway app on it.
+
+[[https://bitbucket.org/instedd/nuntium-api-php/src/01ced3c30931/samples/local_gateway]]
+
+Has the following pages:
+
+# **index.php**: Shows the required steps to get the demo going: Get the local gateway, turn it on, and copying the number on the screen to the page.
+# **create_channel.do.php**: Configures the local gateway creating a channel in Nuntium with the API with the number from the previous step
+# **messaging.php**: Once the channel is created, you can fill in a form to send a message, and you can see in a link the received messages.
+# **send_message.do.php**: Sends the message with the data from the previous form in messaging.php
+# **received_messages.php**: Shows the list of messages sent to the application from your users, querying via RSS
+
+
+Note: Since SMSs are being sent by the android phone, their rate is limited to SIM card speed of 1 outgoing message every a few (typically 6) seconds.
