@@ -8,7 +8,7 @@ There are some in-progress libraries for accessing this API in several languages
   * C#: [[https://bitbucket.org/instedd/nuntium-api-csharp|nuntium-api-csharp]]
   * PHP: [[https://bitbucket.org/instedd/nuntium-api-php|nuntium-api-php]]
   * Ruby: [[https://bitbucket.org/instedd/nuntium-api-ruby|nuntium-api-ruby]]
-  * NodeJS: [[https://www.npmjs.com/package/nuntium-client|nuntium-client]]
+  * NodeJS: [[https://www.npmjs.com/package/nuntium-client]]
 
 == Authentication ==
 
