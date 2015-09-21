@@ -5,10 +5,10 @@
 == Libraries ==
 
 There are some in-progress libraries for accessing this API in several languages:
-  * C#: [[https://bitbucket.org/instedd/nuntium-api-csharp|nuntium-api-csharp]]
-  * PHP: [[https://bitbucket.org/instedd/nuntium-api-php|nuntium-api-php]]
-  * Ruby: [[https://bitbucket.org/instedd/nuntium-api-ruby|nuntium-api-ruby]]
-  * NodeJS: [[https://www.npmjs.com/package/nuntium-client]]
+  * C#: [[nuntium-api-csharp|https://bitbucket.org/instedd/nuntium-api-csharp]]
+  * PHP: [[nuntium-api-php|https://bitbucket.org/instedd/nuntium-api-php]]
+  * Ruby: [[nuntium-api-ruby|https://bitbucket.org/instedd/nuntium-api-ruby]]
+  * NodeJS: [[nuntium-client|https://www.npmjs.com/package/nuntium-client]]
 
 == Authentication ==
 
