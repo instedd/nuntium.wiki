@@ -113,7 +113,7 @@ memcached -d
 
 Follow the [[http://nokogiri.org/tutorials/installing_nokogiri.html|installation instructions on the Nokogiri site]]
 
-= Running in deveolpment mode =
+= Running in development mode =
 
 == Nuntium Services ==
 
