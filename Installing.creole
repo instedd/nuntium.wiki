@@ -3,8 +3,7 @@
 = Installing =
 
 **Important: Nuntium runs only on unix-based systems.**
-  * Download [[http://mercurial.selenic.com|mercurial]]
-  * Download the source code: hg clone http://bitbucket.org/instedd/nuntium
+  * Download the source code: git clone https://github.com/instedd/nuntium
   * Download and install the required libraries by running {{{ bundle }}}
 
 == Set up the database ==
