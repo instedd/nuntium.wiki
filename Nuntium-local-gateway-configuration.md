@@ -1,13 +1,15 @@
+Nuntium can dispatch messages reliably to and from different sources via a downloadable Nuntium Local Gateway program. Here you will find the configuration steps to connect the Nuntium Local Gateway application to a Nuntium channel created in http://nuntium.instedd.org.
+
 # Android app configuration:
 
-If you have an Android powered mobile phone, you don't need a computer to set up your gateway. Just go to Android Market download the application and follow the following configuration steps, and the phone will be used for sending questions and receiving answers.
+If you have an Android powered mobile phone, you don't need a computer to set up your gateway. Just go to Android Market download the application and follow the configuration steps below, and the phone will be used for sending questions and receiving answers.
 
 1. Download the App.
 2. Install the App.
 3. Open the App.
 4. Press the Menu button in order to display the "Settings" icon. 
-5. Click on th icon “Settings”.
-6. Fill the URL field with the Nuntium URL (i.e. http://nuntium.instedd.org).
+5. Click on the icon “Settings”.
+6. Fill the URL field with the Nuntium URL (e.g. http://nuntium.instedd.org).
 7. Navigate to your phone's Applications Manager.
 8. Open the application “Nuntium Local Gateway”. 
 9. Press “Force stop”.
@@ -26,7 +28,8 @@ If you have an Android powered mobile phone, you don't need a computer to set up
 5. Fill the field “Name”. The channel name will be displayed in the Surveda channels listing.
 6. Fill the fields “Password” and "Password confirmation".
 7. Fill the field “Ticket code” with the value generated in the Nuntium Local Gateway application (Nuntium Local Gateway android application step 10).
-8. Press “Create QST server channel”.
-9. Back to the Nuntium Local Gateway android application.
-10. Click on “OK”.
-11. Press the button “Start”.
+8. The other steps included in the form are not required. If you don't need enter optional information you can ignore that optional fields they have no impact on a basic configuration. 
+9. Press “Create QST server channel”.
+10. Back to the Nuntium Local Gateway android application.
+11. Click on “OK”.
+12. Press the button “Start”.
