@@ -7,7 +7,7 @@ If you have an Android powered mobile phone, you don't need a computer to set up
 1. Download the App.
 2. Install the App.
 3. Open the App.
-4. Press the Menu button in order to display the "Settings" icon. 
+4. Press the Menu button in order to display the "Settings" icon. (In some devices the menu button only appears after a long press in the bottom right corner)
 5. Click on the icon “Settings”.
 6. Fill the URL field with the Nuntium URL (e.g. http://nuntium.instedd.org).
 7. Navigate to your phone's Applications Manager.
