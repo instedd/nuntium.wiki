@@ -25,7 +25,7 @@ If you have an Android powered mobile phone, you don't need a computer to set up
 2. Navigate to the "Channels" section.
 3. Expand the options under “Create new…”.
 4. Select “QST server (local gateway) channel”.
-5. Fill the field “Name”. The channel name will be displayed in the Surveda channels listing.
+5. Fill the field “Name”.
 6. Fill the fields “Password” and "Password confirmation".
 7. Fill the field “Ticket code” with the value generated in the Nuntium Local Gateway application (Nuntium Local Gateway android application step 10).
 8. The other steps included in the form are not required. If you don't need enter optional information you can ignore that optional fields they have no impact on a basic configuration. 
