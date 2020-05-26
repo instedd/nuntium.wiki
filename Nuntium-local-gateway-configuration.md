@@ -2,7 +2,7 @@ Nuntium can dispatch messages reliably to and from different sources via a downl
 
 # Android app configuration:
 
-If you have an Android powered mobile phone, you don't need a computer to set up your gateway. Just go to Android Market download the application and follow the configuration steps below, and the phone will be used for sending questions and receiving answers.
+If you have an Android powered mobile phone, you don't need a computer to set up your gateway. Just download the APK https://github.com/instedd/mobile-gateway/releases/download/3.1.1/LGW.apk install it on your android device and follow the configuration steps below, and the phone will be used for sending questions and receiving answers.
 
 1. Download the App.
 2. Install the App.
