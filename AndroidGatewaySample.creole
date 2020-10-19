@@ -2,7 +2,7 @@
 
 See the following example to SMS-enable your web application anywhere in the world with no need to plug things into servers. All you need is an Android phone that can connect to the internet (via WIFI, Edge or 3G) and download the Nuntium Local Gateway app on it.
 
-[[https://bitbucket.org/instedd/nuntium-api-php/src/01ced3c30931/samples/local_gateway]]
+[[https://github.com/instedd/mobile-gateway/releases/download/3.1.1/LGW.apk]]
 
 Has the following pages:
 
